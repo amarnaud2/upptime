@@ -13,7 +13,7 @@
     "time": 224,
     "timeDay": 318,
     "timeWeek": 348,
-    "timeMonth": 387,
+    "timeMonth": 388,
     "timeYear": 227,
     "dailyMinutesDown": {
       "2026-08-19": 16,
@@ -26,19 +26,19 @@
     "url": "https://www.restonosolo.fr",
     "icon": "https://icons.duckduckgo.com/ip3/www.restonosolo.fr.ico",
     "slug": "restonosolo-fr",
-    "status": "up",
-    "uptime": "98.26%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "87.12%",
-    "uptimeMonth": "96.95%",
-    "uptimeYear": "98.01%",
+    "status": "down",
+    "uptime": "98.27%",
+    "uptimeDay": "99.31%",
+    "uptimeWeek": "87.02%",
+    "uptimeMonth": "96.92%",
+    "uptimeYear": "98.03%",
     "time": 471,
     "timeDay": 515,
     "timeWeek": 378,
-    "timeMonth": 415,
+    "timeMonth": 421,
     "timeYear": 467,
     "dailyMinutesDown": {
-      "2026-08-04": 132,
+      "2026-08-04": 35,
       "2026-08-05": 169,
       "2026-08-06": 189,
       "2026-08-07": 112,
@@ -88,7 +88,8 @@
       "2026-12-13": 586,
       "2026-12-12": 73,
       "2026-12-17": 186,
-      "2026-12-16": 454
+      "2026-12-16": 454,
+      "2026-12-18": 10
     }
   },
   {
@@ -96,19 +97,19 @@
     "url": "https://www.restonosolo.fr/en",
     "icon": "https://icons.duckduckgo.com/ip3/www.restonosolo.fr.ico",
     "slug": "restonosolo-fr-en",
-    "status": "up",
-    "uptime": "98.24%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "87.21%",
-    "uptimeMonth": "96.98%",
-    "uptimeYear": "97.99%",
+    "status": "down",
+    "uptime": "98.25%",
+    "uptimeDay": "99.63%",
+    "uptimeWeek": "87.16%",
+    "uptimeMonth": "96.97%",
+    "uptimeYear": "98.00%",
     "time": 398,
     "timeDay": 783,
     "timeWeek": 438,
-    "timeMonth": 455,
+    "timeMonth": 460,
     "timeYear": 399,
     "dailyMinutesDown": {
-      "2026-08-01": 54,
+      "2026-08-01": 23,
       "2026-08-02": 267,
       "2026-08-03": 197,
       "2026-08-04": 259,
@@ -159,7 +160,8 @@
       "2026-12-13": 586,
       "2026-12-12": 68,
       "2026-12-17": 186,
-      "2026-12-16": 450
+      "2026-12-16": 450,
+      "2026-12-18": 5
     }
   },
   {
@@ -167,19 +169,19 @@
     "url": "https://www.lcnm.art",
     "icon": "https://icons.duckduckgo.com/ip3/www.lcnm.art.ico",
     "slug": "lcnm",
-    "status": "up",
+    "status": "down",
     "uptime": "98.30%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "87.31%",
+    "uptimeDay": "99.95%",
+    "uptimeWeek": "87.30%",
     "uptimeMonth": "97.01%",
-    "uptimeYear": "98.05%",
-    "time": 476,
+    "uptimeYear": "98.06%",
+    "time": 477,
     "timeDay": 2270,
     "timeWeek": 1548,
-    "timeMonth": 1300,
+    "timeMonth": 1332,
     "timeYear": 459,
     "dailyMinutesDown": {
-      "2026-07-30": 45,
+      "2026-07-30": 24,
       "2026-07-31": 108,
       "2026-08-01": 90,
       "2026-08-02": 231,
@@ -231,7 +233,8 @@
       "2026-12-13": 586,
       "2026-12-12": 63,
       "2026-12-17": 186,
-      "2026-12-16": 445
+      "2026-12-16": 445,
+      "2026-12-18": 1
     }
   },
   {
@@ -248,7 +251,7 @@
     "time": 295,
     "timeDay": 181,
     "timeWeek": 267,
-    "timeMonth": 316,
+    "timeMonth": 313,
     "timeYear": 288,
     "dailyMinutesDown": {
       "2026-04-08": 27
