@@ -26,17 +26,17 @@
     "url": "https://www.restonosolo.fr",
     "icon": "https://icons.duckduckgo.com/ip3/www.restonosolo.fr.ico",
     "slug": "restonosolo-fr",
-    "status": "down",
-    "uptime": "98.11%",
-    "uptimeDay": "75.56%",
+    "status": "up",
+    "uptime": "98.08%",
+    "uptimeDay": "60.12%",
     "uptimeWeek": "80.15%",
-    "uptimeMonth": "93.41%",
-    "uptimeYear": "97.81%",
+    "uptimeMonth": "92.90%",
+    "uptimeYear": "97.77%",
     "time": 471,
-    "timeDay": 304,
-    "timeWeek": 419,
-    "timeMonth": 420,
-    "timeYear": 467,
+    "timeDay": 313,
+    "timeWeek": 409,
+    "timeMonth": 417,
+    "timeYear": 466,
     "dailyMinutesDown": {
       "2026-08-07": 37,
       "2026-08-08": 186,
@@ -90,7 +90,7 @@
       "2026-12-20": 119,
       "2026-12-19": 35,
       "2026-12-21": 691,
-      "2026-12-23": 352
+      "2026-12-23": 574
     }
   },
   {
@@ -98,16 +98,16 @@
     "url": "https://www.restonosolo.fr/en",
     "icon": "https://icons.duckduckgo.com/ip3/www.restonosolo.fr.ico",
     "slug": "restonosolo-fr-en",
-    "status": "down",
-    "uptime": "98.06%",
-    "uptimeDay": "76.22%",
+    "status": "up",
+    "uptime": "98.02%",
+    "uptimeDay": "60.79%",
     "uptimeWeek": "80.44%",
-    "uptimeMonth": "93.50%",
-    "uptimeYear": "97.75%",
+    "uptimeMonth": "92.99%",
+    "uptimeYear": "97.71%",
     "time": 398,
-    "timeDay": 278,
-    "timeWeek": 454,
-    "timeMonth": 432,
+    "timeDay": 327,
+    "timeWeek": 446,
+    "timeMonth": 430,
     "timeYear": 400,
     "dailyMinutesDown": {
       "2026-08-02": 16,
@@ -165,7 +165,7 @@
       "2026-12-20": 119,
       "2026-12-19": 31,
       "2026-12-21": 681,
-      "2026-12-23": 342
+      "2026-12-23": 564
     }
   },
   {
@@ -173,16 +173,16 @@
     "url": "https://www.lcnm.art",
     "icon": "https://icons.duckduckgo.com/ip3/www.lcnm.art.ico",
     "slug": "lcnm",
-    "status": "down",
-    "uptime": "98.10%",
-    "uptimeDay": "76.88%",
-    "uptimeWeek": "80.72%",
-    "uptimeMonth": "93.59%",
-    "uptimeYear": "97.80%",
+    "status": "up",
+    "uptime": "98.06%",
+    "uptimeDay": "61.47%",
+    "uptimeWeek": "80.73%",
+    "uptimeMonth": "93.08%",
+    "uptimeYear": "97.76%",
     "time": 473,
-    "timeDay": 417,
-    "timeWeek": 1023,
-    "timeMonth": 1219,
+    "timeDay": 534,
+    "timeWeek": 986,
+    "timeMonth": 1202,
     "timeYear": 461,
     "dailyMinutesDown": {
       "2026-08-01": 44,
@@ -240,7 +240,7 @@
       "2026-12-20": 119,
       "2026-12-19": 26,
       "2026-12-21": 672,
-      "2026-12-23": 333
+      "2026-12-23": 555
     }
   },
   {
@@ -258,7 +258,7 @@
     "timeDay": 425,
     "timeWeek": 348,
     "timeMonth": 289,
-    "timeYear": 290,
+    "timeYear": 289,
     "dailyMinutesDown": {
       "2026-04-08": 27
     }
