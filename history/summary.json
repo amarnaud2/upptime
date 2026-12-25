@@ -13,7 +13,7 @@
     "time": 226,
     "timeDay": 291,
     "timeWeek": 320,
-    "timeMonth": 349,
+    "timeMonth": 350,
     "timeYear": 230,
     "dailyMinutesDown": {
       "2026-08-19": 16,
@@ -26,16 +26,16 @@
     "url": "https://www.restonosolo.fr",
     "icon": "https://icons.duckduckgo.com/ip3/www.restonosolo.fr.ico",
     "slug": "restonosolo-fr",
-    "status": "down",
-    "uptime": "98.07%",
-    "uptimeDay": "94.35%",
-    "uptimeWeek": "81.23%",
-    "uptimeMonth": "92.72%",
-    "uptimeYear": "97.76%",
+    "status": "up",
+    "uptime": "98.03%",
+    "uptimeDay": "74.13%",
+    "uptimeWeek": "78.56%",
+    "uptimeMonth": "92.05%",
+    "uptimeYear": "97.71%",
     "time": 471,
-    "timeDay": 0,
-    "timeWeek": 374,
-    "timeMonth": 412,
+    "timeDay": 262,
+    "timeWeek": 363,
+    "timeMonth": 406,
     "timeYear": 466,
     "dailyMinutesDown": {
       "2026-08-08": 186,
@@ -90,7 +90,7 @@
       "2026-12-19": 35,
       "2026-12-21": 691,
       "2026-12-23": 574,
-      "2026-12-25": 81
+      "2026-12-25": 373
     }
   },
   {
@@ -98,16 +98,16 @@
     "url": "https://www.restonosolo.fr/en",
     "icon": "https://icons.duckduckgo.com/ip3/www.restonosolo.fr.ico",
     "slug": "restonosolo-fr-en",
-    "status": "down",
-    "uptime": "98.02%",
-    "uptimeDay": "94.68%",
-    "uptimeWeek": "81.57%",
-    "uptimeMonth": "92.82%",
-    "uptimeYear": "97.70%",
+    "status": "up",
+    "uptime": "97.97%",
+    "uptimeDay": "74.47%",
+    "uptimeWeek": "78.85%",
+    "uptimeMonth": "92.15%",
+    "uptimeYear": "97.65%",
     "time": 398,
-    "timeDay": 0,
-    "timeWeek": 357,
-    "timeMonth": 425,
+    "timeDay": 293,
+    "timeWeek": 351,
+    "timeMonth": 420,
     "timeYear": 400,
     "dailyMinutesDown": {
       "2026-08-03": 197,
@@ -165,7 +165,7 @@
       "2026-12-19": 31,
       "2026-12-21": 681,
       "2026-12-23": 564,
-      "2026-12-25": 77
+      "2026-12-25": 368
     }
   },
   {
@@ -173,15 +173,15 @@
     "url": "https://www.lcnm.art",
     "icon": "https://icons.duckduckgo.com/ip3/www.lcnm.art.ico",
     "slug": "lcnm",
-    "status": "down",
-    "uptime": "98.06%",
-    "uptimeDay": "95.00%",
-    "uptimeWeek": "81.90%",
-    "uptimeMonth": "92.91%",
-    "uptimeYear": "97.75%",
-    "time": 473,
-    "timeDay": 0,
-    "timeWeek": 681,
+    "status": "up",
+    "uptime": "98.01%",
+    "uptimeDay": "74.80%",
+    "uptimeWeek": "79.14%",
+    "uptimeMonth": "92.25%",
+    "uptimeYear": "97.69%",
+    "time": 472,
+    "timeDay": 551,
+    "timeWeek": 668,
     "timeMonth": 1210,
     "timeYear": 461,
     "dailyMinutesDown": {
@@ -241,7 +241,7 @@
       "2026-12-19": 26,
       "2026-12-21": 672,
       "2026-12-23": 555,
-      "2026-12-25": 72
+      "2026-12-25": 363
     }
   },
   {
@@ -258,7 +258,7 @@
     "time": 296,
     "timeDay": 165,
     "timeWeek": 307,
-    "timeMonth": 288,
+    "timeMonth": 292,
     "timeYear": 289,
     "dailyMinutesDown": {
       "2026-04-08": 27
